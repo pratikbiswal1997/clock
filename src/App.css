@@ -1,0 +1,29 @@
+.clockname{
+  /* border:2px solid black; */
+  font-size: 30px;
+  font-weight: 500;
+  color:blue;
+  margin:10px;
+}
+.clocktime{
+  font-size: 30px;
+  font-weight: 200;
+  color:black;
+  /* border:2px solid black; */
+  margin:10px;
+}
+.slogan{
+  font-size: 20px;
+  font-weight: 500;
+  color:gray;
+  /* border:2px solid black; */
+  margin:10px;
+}
+
+.container{
+  display:flex;
+  flex-flow: column wrap;
+  align-items: center;
+  justify-content: center;
+  border:3px solid red;
+}
